@@ -381,7 +381,7 @@ curl -X POST \
       },
       "experienceCloud": {
         "analytics": {
-          "supplementalDataId" : "23423498732598234",
+          "supplementalDataId" : "0123456789ABCDEF-FEDCBA9876543210",
           "trackingServer": "ags041.sc.omtrdc.net",
           "logging": "server_side"
         }
@@ -1077,7 +1077,7 @@ curl -X POST \
       },
       "experienceCloud": {
         "analytics": {
-          "supplementalDataId" : "23423498732598234",
+          "supplementalDataId" : "0123456789ABCDEF-FEDCBA9876543210",
           "trackingServer": "ags041.sc.omtrdc.net",
           "logging": "server_side"
         }
