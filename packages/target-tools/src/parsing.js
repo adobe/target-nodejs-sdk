@@ -17,13 +17,7 @@ export function parseDomainPsl(host) {
 
   const parseResult = psl.parse(host);
 
-  if (parseResult.subdomain) {
-    result.subdomain = parseResult.subdomain.startsWith("www")
-      ? parseResult.subdomain.substring(4)
-      : parseResult.subdomain;
-  } else {
-    result.subdomain = "";
-  }
+  result.subdomain = (parseResult.subdomain || "").replace(/^www(?:\.|$)/, "");
 
   result.domain = parseResult.domain;
   result.topLevelDomain = parseResult.tld;
