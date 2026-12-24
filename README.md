@@ -37,7 +37,7 @@ npm i @adobe/target-nodejs-sdk -P
 
 ### Super Simple to Use
 
-Please take a look at [our documentation](https://adobetarget-sdks.gitbook.io/docs/sdk-reference-guides/nodejs-sdk) to learn how to use the Node.js SDK.
+See the [Adobe Target Node.js SDK overview](https://experienceleague.adobe.com/en/docs/target-dev/developer/server-side/node-js/overview) for installation and setup instructions.
 
 ## Development
 
